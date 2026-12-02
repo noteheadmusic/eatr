@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><rect width="200" height="200" fill="#B5DFF5"/><circle cx="100" cy="100" r="86" fill="#FFF0BA" stroke="#080808" stroke-width="8"/>
+<circle cx="41" cy="94" r="13.5" fill="#080808"/><circle cx="159" cy="94" r="13.5" fill="#080808"/>
+<path id="shine" d="M33 90 C36 81 46 81 49 90 Q50 93 46 92 Q41 89 36 92 Q32 94 33 90Z" fill="#FFFFFF"/><path d="M33 90 C36 81 46 81 49 90 Q50 93 46 92 Q41 89 36 92 Q32 94 33 90Z" transform="translate(118 0)" fill="#FFFFFF"/>
+<ellipse cx="100" cy="96" rx="43" ry="39" fill="#080808"/>
+<defs><clipPath id="eatrteeth"><ellipse cx="100" cy="96" rx="37.5" ry="33.5"/></clipPath></defs>
+<g clip-path="url(#eatrteeth)" fill="#FFFFFF"><rect x="64" y="55" width="12" height="29" rx="6"/><rect x="79" y="55" width="12" height="29" rx="6"/><rect x="94" y="55" width="12" height="29" rx="6"/><rect x="109" y="55" width="12" height="29" rx="6"/><rect x="124" y="55" width="12" height="29" rx="6"/></g>
+<path d="M67 110 C80 90 104 97 108 118 C108.5 121 112 121 112 118 C112 112 109 106 104 102 C115 92 128 98 133 110 C117 136 83 136 67 110Z" fill="#FF707E"/></svg>
